@@ -1,0 +1,56 @@
+<html>
+
+<head>
+<title>Contact Me</title>
+
+<script>
+
+function checkForm(){
+
+var name = document.getElementById("name").value
+var email = document.getElementById("email").value
+var country = document.getElementById("country").value
+var comment = document.getElementById("comment").value
+
+if(name == "" || email == "" || country == "" || comment == ""){
+alert("Fill all fields")
+return false
+}
+
+alert("Done")
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<h1>Contact Me</h1>
+
+<form onsubmit="return checkForm()">
+
+Name:<br>
+<input type="text" id="name"><br><br>
+
+Email:<br>
+<input type="text" id="email"><br><br>
+
+Country:<br>
+<input type="text" id="country"><br><br>
+
+Comment:<br>
+<textarea id="comment"></textarea><br><br>
+
+<input type="submit" value="Send">
+
+</form>
+
+<br><br>
+
+<a href="index.html">Home</a>
+
+</body>
+
+</html>
